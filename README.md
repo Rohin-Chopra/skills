@@ -55,7 +55,7 @@ cd iphone-app/scripts
 
 ## The website
 
-`site/` is an Astro site and `infra/` hosts it on S3 and CloudFront with Pulumi. To list a new skill, add a Markdown file to `site/src/content/skills/`.
+`site/` is an Astro site and `infra/` hosts it on S3 and CloudFront with Pulumi. To list a planned skill, add a Markdown file to `site/src/content/skills/`. A finished skill also needs its own plant drawing and an entry in `.claude-plugin/marketplace.json`; [DESIGN.md](DESIGN.md) explains how.
 
 ```sh
 cd site && npm install && npm run dev   # work on it

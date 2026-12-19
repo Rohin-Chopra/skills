@@ -1,0 +1,400 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-19T02:37:25Z",
+  "title": "Design System: Skills Catalogue",
+  "extensions": {
+    "colorMeta": {
+      "ground": {
+        "role": "primary",
+        "displayName": "Spring Ground",
+        "canonical": "#b9e36c",
+        "tonalRamp": [
+          "oklch(15% 0.062 126)",
+          "oklch(27% 0.1 126)",
+          "oklch(39% 0.131 126)",
+          "oklch(51% 0.154 126)",
+          "oklch(63% 0.154 126)",
+          "oklch(75% 0.123 126)",
+          "oklch(86% 0.077 126)",
+          "oklch(95% 0.039 126)"
+        ]
+      },
+      "ink": {
+        "role": "primary",
+        "displayName": "Ink Green",
+        "canonical": "#123b22",
+        "tonalRamp": [
+          "oklch(15% 0.026 154)",
+          "oklch(27% 0.042 154)",
+          "oklch(39% 0.054 154)",
+          "oklch(51% 0.064 154)",
+          "oklch(63% 0.064 154)",
+          "oklch(75% 0.051 154)",
+          "oklch(86% 0.032 154)",
+          "oklch(95% 0.016 154)"
+        ]
+      },
+      "ink-deep": {
+        "role": "neutral",
+        "displayName": "Deep Ink",
+        "canonical": "#0a2414",
+        "tonalRamp": [
+          "oklch(15% 0.018 154)",
+          "oklch(27% 0.029 154)",
+          "oklch(39% 0.038 154)",
+          "oklch(51% 0.045 154)",
+          "oklch(63% 0.045 154)",
+          "oklch(75% 0.036 154)",
+          "oklch(86% 0.022 154)",
+          "oklch(95% 0.011 154)"
+        ]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "White",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "oklch(15% 0.0 0)",
+          "oklch(27% 0.0 0)",
+          "oklch(39% 0.0 0)",
+          "oklch(51% 0 0)",
+          "oklch(63% 0 0)",
+          "oklch(75% 0.0 0)",
+          "oklch(86% 0.0 0)",
+          "oklch(95% 0.0 0)"
+        ]
+      },
+      "red": {
+        "role": "secondary",
+        "displayName": "Packet Red",
+        "canonical": "#d4301c",
+        "tonalRamp": [
+          "oklch(15% 0.081 31)",
+          "oklch(27% 0.132 31)",
+          "oklch(39% 0.172 31)",
+          "oklch(51% 0.203 31)",
+          "oklch(63% 0.203 31)",
+          "oklch(75% 0.162 31)",
+          "oklch(86% 0.101 31)",
+          "oklch(95% 0.051 31)"
+        ]
+      },
+      "violet": {
+        "role": "secondary",
+        "displayName": "Packet Violet",
+        "canonical": "#5b3fa8",
+        "tonalRamp": [
+          "oklch(15% 0.064 291)",
+          "oklch(27% 0.104 291)",
+          "oklch(39% 0.137 291)",
+          "oklch(51% 0.161 291)",
+          "oklch(63% 0.161 291)",
+          "oklch(75% 0.129 291)",
+          "oklch(86% 0.08 291)",
+          "oklch(95% 0.04 291)"
+        ]
+      },
+      "marigold": {
+        "role": "secondary",
+        "displayName": "Packet Marigold",
+        "canonical": "#ffb81c",
+        "tonalRamp": [
+          "oklch(15% 0.067 80)",
+          "oklch(27% 0.108 80)",
+          "oklch(39% 0.142 80)",
+          "oklch(51% 0.167 80)",
+          "oklch(63% 0.167 80)",
+          "oklch(75% 0.133 80)",
+          "oklch(86% 0.083 80)",
+          "oklch(95% 0.042 80)"
+        ]
+      },
+      "blue": {
+        "role": "secondary",
+        "displayName": "Packet Blue",
+        "canonical": "#1668ac",
+        "tonalRamp": [
+          "oklch(15% 0.052 249)",
+          "oklch(27% 0.085 249)",
+          "oklch(39% 0.111 249)",
+          "oklch(51% 0.131 249)",
+          "oklch(63% 0.131 249)",
+          "oklch(75% 0.105 249)",
+          "oklch(86% 0.065 249)",
+          "oklch(95% 0.033 249)"
+        ]
+      },
+      "leaf": {
+        "role": "tertiary",
+        "displayName": "Leaf",
+        "canonical": "#2c8a45",
+        "tonalRamp": [
+          "oklch(15% 0.054 149)",
+          "oklch(27% 0.088 149)",
+          "oklch(39% 0.115 149)",
+          "oklch(51% 0.136 149)",
+          "oklch(63% 0.136 149)",
+          "oklch(75% 0.109 149)",
+          "oklch(86% 0.068 149)",
+          "oklch(95% 0.034 149)"
+        ]
+      },
+      "leaf-light": {
+        "role": "tertiary",
+        "displayName": "Young Leaf",
+        "canonical": "#55b04c",
+        "tonalRamp": [
+          "oklch(15% 0.065 142)",
+          "oklch(27% 0.106 142)",
+          "oklch(39% 0.139 142)",
+          "oklch(51% 0.163 142)",
+          "oklch(63% 0.163 142)",
+          "oklch(75% 0.13 142)",
+          "oklch(86% 0.082 142)",
+          "oklch(95% 0.041 142)"
+        ]
+      },
+      "ground-tint": {
+        "role": "neutral",
+        "displayName": "Ground Tint",
+        "canonical": "#e6f5c6",
+        "tonalRamp": [
+          "oklch(15% 0.025 122)",
+          "oklch(27% 0.041 122)",
+          "oklch(39% 0.054 122)",
+          "oklch(51% 0.063 122)",
+          "oklch(63% 0.063 122)",
+          "oklch(75% 0.051 122)",
+          "oklch(86% 0.032 122)",
+          "oklch(95% 0.016 122)"
+        ]
+      },
+      "ground-pale": {
+        "role": "neutral",
+        "displayName": "Pale Ground",
+        "canonical": "#eef8dc",
+        "tonalRamp": [
+          "oklch(15% 0.015 123)",
+          "oklch(27% 0.025 123)",
+          "oklch(39% 0.033 123)",
+          "oklch(51% 0.038 123)",
+          "oklch(63% 0.038 123)",
+          "oklch(75% 0.031 123)",
+          "oklch(86% 0.019 123)",
+          "oklch(95% 0.01 123)"
+        ]
+      },
+      "placeholder": {
+        "role": "neutral",
+        "displayName": "Placeholder Green",
+        "canonical": "#55705f",
+        "tonalRamp": [
+          "oklch(15% 0.017 157)",
+          "oklch(27% 0.027 157)",
+          "oklch(39% 0.035 157)",
+          "oklch(51% 0.041 157)",
+          "oklch(63% 0.041 157)",
+          "oklch(75% 0.033 157)",
+          "oklch(86% 0.021 157)",
+          "oklch(95% 0.01 157)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The two-line home headline."
+      },
+      "packet-lead": {
+        "displayName": "Packet Lead",
+        "purpose": "Skill name on the large packet."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headings."
+      },
+      "packet-small": {
+        "displayName": "Packet Small",
+        "purpose": "Names on the smaller packets."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Default text, held to 60ch."
+      },
+      "body-large": {
+        "displayName": "Body Large",
+        "purpose": "The explanation section."
+      },
+      "note": {
+        "displayName": "Note",
+        "purpose": "Requirements and help beside the action."
+      },
+      "action": {
+        "displayName": "Action",
+        "purpose": "Button text."
+      },
+      "code": {
+        "displayName": "Code",
+        "purpose": "Developer commands."
+      }
+    },
+    "shadows": [
+      {
+        "name": "hanging-paper",
+        "value": "0 1.4rem 2.2rem -.6rem rgb(18 59 34 / .42)",
+        "purpose": "Packets and the packet back only."
+      }
+    ],
+    "motion": [
+      {
+        "name": "out",
+        "value": "cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "Shared ease for plants and button movement."
+      },
+      {
+        "name": "grow",
+        "value": "transform .9s var(--out)",
+        "purpose": "Phone and leaves follow --grow as the idea is typed; new leaves delay .08s and .16s."
+      },
+      {
+        "name": "sprout-label",
+        "value": "transform .7s var(--out)",
+        "purpose": "Small sprout beside the label on narrow screens."
+      },
+      {
+        "name": "entrance",
+        "value": "sprout 1.1s var(--out) both",
+        "purpose": "The phone plant comes up once on load; off with reduced motion."
+      },
+      {
+        "name": "button",
+        "value": "background .2s, translate .3s var(--out)",
+        "purpose": "Primary button hover and press."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "stack-rack",
+        "value": "70rem"
+      },
+      {
+        "name": "single-column",
+        "value": "46rem"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Open in Claude button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The one primary action on a ready packet.",
+      "html": "<a class=\"ds-button\" href=\"#\">Open in Claude</a>",
+      "css": ".ds-button { display: inline-block; border: 0; cursor: pointer; background: var(--ink); color: #fff; font-family: 'Jost Variable', Futura, 'Century Gothic', sans-serif; font-weight: 700; font-size: 1.3125rem; line-height: 1; padding: 1.05rem 1.6rem; border-radius: 99rem; text-decoration: none; transition: background .2s, translate .3s var(--out); } .ds-button:hover { background: #0a2414; translate: 0 -2px; } .ds-button:active { translate: 0 1px; } .ds-button:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; } @media (prefers-reduced-motion: reduce) { .ds-button { transition: none; } }"
+    },
+    {
+      "name": "Text button",
+      "kind": "button",
+      "description": "Quiet copy alternative. Inherits the text colour of its paper.",
+      "html": "<button class=\"ds-text-button\" type=\"button\">Copy the message instead</button>",
+      "css": ".ds-text-button { border: 0; background: none; color: inherit; font-family: 'Jost Variable', Futura, 'Century Gothic', sans-serif; font-size: 1.1875rem; font-weight: 600; text-decoration: underline; text-underline-offset: .2em; padding: .5rem 0; cursor: pointer; } .ds-text-button:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; border-radius: 4px; }"
+    },
+    {
+      "name": "Idea field",
+      "kind": "input",
+      "refersTo": "idea-field",
+      "description": "Finishes the sentence its label starts.",
+      "html": "<div class=\"ds-idea\"><label class=\"ds-label\" for=\"ds-idea-1\">I want an iPhone app that</label><textarea class=\"ds-field\" id=\"ds-idea-1\" rows=\"2\" placeholder=\"counts the glasses of water I drink\"></textarea></div>",
+      "css": ".ds-idea { box-sizing: border-box; max-width: 34rem; padding: 1.25rem; background: var(--red); color: #fff; font-family: 'Jost Variable', Futura, 'Century Gothic', sans-serif; font-size: 1.1875rem; } .ds-label { display: block; margin-bottom: .45rem; font-weight: 700; } .ds-field { display: block; box-sizing: border-box; width: 100%; resize: vertical; min-height: 4.9rem; border: 0; border-radius: .5rem; padding: .8rem 1rem; font-family: 'Jost Variable', Futura, 'Century Gothic', sans-serif; font-size: 1.1875rem; font-weight: 450; line-height: 1.35; color: var(--ink); background: #fff; caret-color: var(--red); } .ds-field::placeholder { color: #55705f; opacity: 1; } .ds-field:focus-visible { outline: 4px solid var(--ink); outline-offset: 0; }"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "description": "Plain header row with no bar.",
+      "html": "<header class=\"ds-top\"><a href=\"#\">Skills</a><nav class=\"ds-links\" aria-label=\"Main\"><a href=\"#\">How it works</a><a href=\"#\">GitHub</a></nav></header>",
+      "css": ".ds-top { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 1.1rem; background: var(--ground); color: var(--ink); font-family: 'Jost Variable', Futura, 'Century Gothic', sans-serif; font-size: 1.1875rem; font-weight: 650; } .ds-links { display: flex; gap: 1.5rem; } .ds-top a { color: inherit; text-decoration: none; padding-block: .5rem; } .ds-top a:hover { text-decoration: underline; } .ds-top a:active { text-decoration: underline; } .ds-top a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; border-radius: 4px; }"
+    },
+    {
+      "name": "Lead packet",
+      "kind": "card",
+      "refersTo": "packet-red",
+      "description": "The large ready packet. The frame stands in for a real app screenshot; plant shown at rest, before typing.",
+      "html": "<article class=\"ds-lead\"><div><h2 class=\"ds-lead-name\">iPhone app</h2><p class=\"ds-lead-text\">Say what you want. Claude builds it and puts it on your own iPhone.</p><label class=\"ds-label\" for=\"ds-idea-2\">I want an iPhone app that</label><textarea class=\"ds-field\" id=\"ds-idea-2\" rows=\"2\" placeholder=\"counts the glasses of water I drink\"></textarea><a class=\"ds-button ds-lead-action\" href=\"#\">Open in Claude</a></div><div class=\"ds-plant\"><svg viewBox=\"0 0 400 420\" aria-hidden=\"true\"><path d=\"M200 420V0\" stroke=\"var(--ink)\" stroke-width=\"20\"/><g transform=\"translate(0 -42)\"><g class=\"ds-leaf\"><path d=\"M200 400C90 412 34 350 14 280c104-8 178 34 186 120z\"/><path class=\"ds-vein\" d=\"M200 400C150 366 92 320 14 280\"/></g><g class=\"ds-leaf\"><path d=\"M200 345c110 12 166-50 186-120-104-8-178 34-186 120z\"/><path class=\"ds-vein\" d=\"M200 345c50-34 108-80 186-120\"/></g></g></svg><div class=\"ds-phone\"></div></div></article>",
+      "css": ".ds-lead { position: relative; overflow: hidden; border-radius: .4rem .4rem .15rem .15rem; box-shadow: 0 1.4rem 2.2rem -.6rem rgb(18 59 34 / .42); font-family: 'Jost Variable', Futura, 'Century Gothic', sans-serif; } .ds-lead::before { content: ''; position: absolute; top: 1.25rem; left: 50%; translate: -50%; width: 4.2rem; height: .9rem; border-radius: 1rem; background: linear-gradient(var(--ground) .1rem, var(--ink) .1rem .8rem, var(--ground) .8rem); } .ds-lead::after { content: ''; position: absolute; inset: auto 0 0; height: .8rem; background: repeating-linear-gradient(90deg, rgb(0 0 0 / .16) 0 2px, transparent 2px 7px); pointer-events: none; } .ds-lead { background: var(--red); color: #fff; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 15.5rem); gap: 1rem; padding: 3.6rem 1.75rem 0 2.25rem; font-size: 1.1875rem; font-weight: 450; line-height: 1.5; } .ds-lead-name { margin: 0; font-weight: 750; letter-spacing: -.025em; font-size: clamp(2.9rem, 4.4vw, 4.1rem); line-height: .9; } .ds-lead-text { margin: 1rem 0 1.6rem; max-width: 30ch; } .ds-lead-action { margin: .9rem 0 2.4rem; } .ds-plant { position: relative; min-height: 36rem; } .ds-plant svg { position: absolute; bottom: -1px; left: 50%; translate: -50%; width: 21rem; overflow: visible; } .ds-leaf path { fill: var(--leaf); } .ds-leaf .ds-vein { fill: none; stroke: var(--ink); stroke-width: 4; } .ds-phone { position: absolute; box-sizing: border-box; left: 50%; bottom: 11.2rem; width: 12rem; aspect-ratio: 780 / 1688; background: #fff; border: .5rem solid var(--ink); border-radius: 2rem; transform: translateX(-50%) rotate(5deg) scale(.74); transform-origin: 50% 100%; } .ds-label { display: block; margin-bottom: .45rem; font-weight: 700; } .ds-field { display: block; box-sizing: border-box; width: 100%; resize: vertical; min-height: 4.9rem; border: 0; border-radius: .5rem; padding: .8rem 1rem; font-family: 'Jost Variable', Futura, 'Century Gothic', sans-serif; font-size: 1.1875rem; font-weight: 450; line-height: 1.35; color: var(--ink); background: #fff; caret-color: var(--red); } .ds-field::placeholder { color: #55705f; opacity: 1; } .ds-field:focus-visible { outline: 4px solid var(--ink); outline-offset: 0; } .ds-button { display: inline-block; border: 0; cursor: pointer; background: var(--ink); color: #fff; font-family: 'Jost Variable', Futura, 'Century Gothic', sans-serif; font-weight: 700; font-size: 1.3125rem; line-height: 1; padding: 1.05rem 1.6rem; border-radius: 99rem; text-decoration: none; transition: background .2s, translate .3s var(--out); } .ds-button:hover { background: #0a2414; translate: 0 -2px; } .ds-button:active { translate: 0 1px; } .ds-button:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; } @media (prefers-reduced-motion: reduce) { .ds-button { transition: none; } }"
+    },
+    {
+      "name": "Planned packet",
+      "kind": "card",
+      "refersTo": "packet-marigold",
+      "description": "A small packet for a skill that does not exist yet. Marigold takes ink text.",
+      "html": "<article class=\"ds-small\"><h2 class=\"ds-small-name\">Apple TV app</h2><p class=\"ds-small-text\">Make an app for the TV in your living room.</p><strong class=\"ds-planned\">Not ready yet</strong><svg class=\"ds-art\" viewBox=\"0 0 240 300\" aria-hidden=\"true\"><path d=\"M120 520V140\" stroke=\"var(--ink)\" stroke-width=\"20\"/><path fill=\"var(--leaf)\" d=\"M120 290C60 290 34 250 30 196c58 6 90 36 90 94zM120 290c60 0 86-40 90-94-58 6-90 36-90 94z\"/><path fill=\"var(--leaf)\" d=\"M120 268c-34-18-44-52-34-88 30 18 42 50 34 88z\"/><rect x=\"18\" y=\"34\" width=\"204\" height=\"122\" rx=\"12\" fill=\"var(--ink)\"/><rect x=\"27\" y=\"43\" width=\"186\" height=\"104\" rx=\"5\" fill=\"var(--blue)\"/><path d=\"M27 120c40-40 66-10 96-30 34-22 50-10 90-36v88a5 5 0 0 1-5 5H32a5 5 0 0 1-5-5z\" fill=\"var(--ground)\"/><circle cx=\"70\" cy=\"72\" r=\"14\" fill=\"#fff\"/></svg></article>",
+      "css": ".ds-small { position: relative; overflow: hidden; border-radius: .4rem .4rem .15rem .15rem; box-shadow: 0 1.4rem 2.2rem -.6rem rgb(18 59 34 / .42); font-family: 'Jost Variable', Futura, 'Century Gothic', sans-serif; } .ds-small::before { content: ''; position: absolute; top: 1.25rem; left: 50%; translate: -50%; width: 4.2rem; height: .9rem; border-radius: 1rem; background: linear-gradient(var(--ground) .1rem, var(--ink) .1rem .8rem, var(--ground) .8rem); } .ds-small::after { content: ''; position: absolute; inset: auto 0 0; height: .8rem; background: repeating-linear-gradient(90deg, rgb(0 0 0 / .16) 0 2px, transparent 2px 7px); pointer-events: none; } .ds-small { box-sizing: border-box; background: var(--marigold); color: var(--ink); display: flex; flex-direction: column; width: 12.3rem; min-height: 31rem; padding: 3.5rem 1.1rem 0; } .ds-small-name { margin: 0; font-weight: 750; letter-spacing: -.025em; font-size: 1.85rem; line-height: 1; min-height: 2em; } .ds-small-text { margin: .6rem 0 0; font-size: 1.0625rem; font-weight: 450; line-height: 1.35; min-height: 4.05em; } .ds-planned { position: relative; display: block; margin: 1rem -1.1rem 0; padding: .6rem 1.1rem; background: #fff; color: var(--ink); font-weight: 650; font-size: 1.0313rem; line-height: 1.2; } .ds-art { display: block; width: 100%; margin-top: auto; padding-top: 1.25rem; overflow: visible; }"
+    },
+    {
+      "name": "Packet back",
+      "kind": "card",
+      "refersTo": "packet-back",
+      "description": "White back of a skill packet with numbered steps.",
+      "html": "<article class=\"ds-back\"><h2 class=\"ds-back-title\">What happens</h2><ol class=\"ds-steps\"><li><h3>Say what it should do</h3><p>You agree on a small first version. Claude writes all the code.</p><p class=\"ds-you\"><strong>Your part:</strong> Describe your idea in your own words.</p></li></ol></article>",
+      "css": ".ds-back { background: #fff; color: var(--ink); border-top: 1.1rem solid var(--red); border-radius: .15rem; box-shadow: 0 1.4rem 2.2rem -.6rem rgb(18 59 34 / .42); padding: clamp(1.75rem, 5vw, 4.5rem); font-family: 'Jost Variable', Futura, 'Century Gothic', sans-serif; font-size: 1.1875rem; font-weight: 450; line-height: 1.5; } .ds-back-title { margin: 0 0 1.5rem; font-weight: 750; letter-spacing: -.025em; font-size: clamp(1.9rem, 3vw, 2.6rem); line-height: 1; } .ds-steps { list-style: none; margin: 0; padding: 0; counter-reset: s; } .ds-steps li { counter-increment: s; position: relative; padding-left: 4rem; } .ds-steps li::before { content: counter(s); position: absolute; left: 0; top: -.15rem; width: 2.6rem; height: 2.6rem; display: grid; place-items: center; border-radius: 50%; background: var(--red); color: #fff; font-weight: 750; font-size: 1.375rem; line-height: 1; } .ds-steps h3 { margin: 0; font-weight: 750; letter-spacing: -.025em; font-size: 1.625rem; line-height: 1.2; } .ds-steps p { margin: .4rem 0 0; max-width: 60ch; } .ds-steps .ds-you { background: #e6f5c6; padding: .6rem .9rem; border-radius: .4rem; margin-top: .8rem; width: fit-content; }"
+    },
+    {
+      "name": "Code block",
+      "kind": "custom",
+      "refersTo": "code-block",
+      "description": "Developer commands, on the ink section only.",
+      "html": "<pre class=\"ds-code\"><code>/plugin install skill-name@catalogue</code></pre>",
+      "css": ".ds-code { margin: 0; padding: 1.1rem 1.25rem; white-space: pre-wrap; overflow-wrap: anywhere; background: #0a2414; color: #eef8dc; border-radius: .5rem; font: 500 1rem/1.7 ui-monospace, SFMono-Regular, Menlo, monospace; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Seed Packet Rack",
+    "overview": "A skill is a seed packet: type one sentence, grow a real thing. The site is a spring-green shop wall with one dark rail across it, and saturated paper packets hanging from that rail. Each packet carries a plant, and the plant's bloom is the thing the visitor ends up holding.\n\nThe look is printed paper, not software: solid colour, big geometric letters, flat drawings, a punched hole at the top and a crimped seal along the foot. Detail goes where it explains something. The one photographic element is a real screenshot of a finished app, because that is the proof.\n\nThe available skill takes the large packet and owns the only action. Planned skills hang beside it, smaller and plainly marked. The signature interaction belongs to the metaphor: the plant grows as the visitor types.",
+    "keyCharacteristics": [
+      "Spring-green ground with ink green for text, the rail, stems and buttons.",
+      "One solid paper colour per packet.",
+      "Heavy, tight Jost headlines over readable Jost body text.",
+      "Flat plant drawings whose bloom is the finished thing.",
+      "One large ready packet, smaller planned packets."
+    ],
+    "rules": [
+      {
+        "name": "The One Paper Rule",
+        "body": "A packet is one solid colour, set once as `--paper`. The top edge on the packet's back repeats it, so front and back read as the same packet.",
+        "section": "colors"
+      },
+      {
+        "name": "The Marigold Rule",
+        "body": "Text on marigold is ink green (7.24:1). White on marigold is only 1.73:1. The other three papers take white text (red 4.95:1, blue 5.82:1, violet 7.72:1).",
+        "section": "colors"
+      },
+      {
+        "name": "The Heavy Head Rule",
+        "body": "Every heading is weight 750 with -0.025em tracking and balanced wrapping. Labels, buttons and standalone links use 600 to 700; body text and notes stay at 450.",
+        "section": "typography"
+      },
+      {
+        "name": "The Paper Only Rule",
+        "body": "If it is not a sheet of paper, it has no shadow. Buttons, fields, bands and drawings stay flat.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do make the bloom the finished thing, recognisable without its label.",
+      "Do keep one packet large, with the only primary button in the rack.",
+      "Do label every planned skill \"Not ready yet\" in the white band.",
+      "Do show needs and cost beside the button, before the visitor starts.",
+      "Do use ink text on marigold and white text on red, violet and blue.",
+      "Do use real screenshots of things made with the skill.",
+      "Do keep the page complete without JavaScript and calm with reduced motion."
+    ],
+    "donts": [
+      "Don't turn the rack into a searchable grid of identical cards.",
+      "Don't put white text on marigold.",
+      "Don't add shadows to anything but paper, and don't use hard offset shadows.",
+      "Don't shade or texture the plant drawings; they are flat print.",
+      "Don't give a planned skill a button or a link.",
+      "Don't add a second typeface for headings."
+    ]
+  }
+}
