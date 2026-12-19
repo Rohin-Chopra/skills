@@ -19,6 +19,7 @@ export const collections = {
       z.object({
         ...base,
         status: z.literal('ready'),
+        needsShort: z.string(),
         ideaLabel: z.string(),
         ideaExample: z.string(),
         goal: z.string(),

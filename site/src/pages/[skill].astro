@@ -29,7 +29,7 @@ if (d.status !== 'ready') throw new Error('unreachable');
 
   <div class="wrap">
     <article class={`back ${d.colour}`}>
-      <section>
+      <section id="need">
         <h2>What you need</h2>
         <dl class="needs">
           {d.needs.map((n) => <div><dt>{n.item}</dt><dd>{n.note}</dd></div>)}

@@ -5,6 +5,7 @@ status: ready
 colour: red
 art: phone
 order: 1
+needsShort: You need a Mac with 50 GB free, an iPhone and its cable, and a paid Claude plan. The first setup is slow.
 ideaLabel: I want an iPhone app that
 ideaExample: counts the glasses of water I drink
 goal: make an iPhone app and put it on my own phone

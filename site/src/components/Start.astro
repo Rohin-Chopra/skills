@@ -9,15 +9,25 @@ if (d.status !== 'ready') throw new Error(`${skill.id} is not ready`);
 const prompt = promptFor(skill.id, d.goal);
 ---
 <div class="start" data-start data-prompt={prompt}>
-  <label for="idea">{d.ideaLabel}</label>
+  <label for="idea">
+    {d.ideaLabel}
+    <svg class="sprout" viewBox="0 0 60 44" aria-hidden="true">
+      <path d="M30 44V22" stroke="var(--ink)" stroke-width="5" />
+      <path class="sl" d="M30 32C12 34 3 22 1 8c18-1 28 8 29 24z" /><path class="sr" d="M30 26c18 2 27-8 29-24-18-1-28 8-29 24z" />
+    </svg>
+  </label>
   <textarea id="idea" rows="2" maxlength="400" placeholder={d.ideaExample} autocomplete="off"></textarea>
-  <div class="actions">
+  <p class="need">{d.needsShort} <a href={`/${skill.id}/#need`}>See the full list</a></p>
+  <div class="actions on-mac">
     <a class="button" href={claudeLink(prompt)} data-open>Open in Claude</a>
     <button class="text-button" type="button" data-copy hidden>Copy the message instead</button>
   </div>
+  <div class="actions on-phone">
+    <button class="button" type="button" data-send hidden>Send this to my Mac</button>
+  </div>
   <p class="hint" role="status" data-hint>
     <span class="on-mac">Opens the Claude app on your Mac with your message typed in. Nothing happens? <a href={DOWNLOAD}>Get the Claude app</a> first.</span>
-    <span class="on-phone">This needs a Mac. Open this page there to start.</span>
+    <span class="on-phone">You build on a Mac, so open this page there. Your idea goes with the link.</span>
   </p>
 </div>
 <script>
@@ -25,22 +35,38 @@ const prompt = promptFor(skill.id, d.goal);
     const idea = root.querySelector<HTMLTextAreaElement>('textarea')!;
     const open = root.querySelector<HTMLAnchorElement>('[data-open]')!;
     const copy = root.querySelector<HTMLButtonElement>('[data-copy]')!;
+    const send = root.querySelector<HTMLButtonElement>('[data-send]')!;
     const hint = root.querySelector<HTMLElement>('[data-hint]')!;
     const packet = root.closest<HTMLElement>('.packet');
-    const message = () => root.dataset.prompt + (idea.value.trim() || '');
+    const message = () => root.dataset.prompt + idea.value.trim();
     const update = () => {
       open.href = `claude://code/new?q=${encodeURIComponent(message())}`;
       packet?.style.setProperty('--grow', String(Math.min(idea.value.trim().length / 36, 1)));
     };
+    const toClipboard = async (text: string, done: string) => {
+      try {
+        await navigator.clipboard.writeText(text);
+        hint.textContent = done;
+      } catch {
+        hint.textContent = 'Your browser blocked copying.';
+      }
+    };
+    // An idea sent from a phone arrives after the #, so it never reaches the server.
+    const sent = new URLSearchParams(location.hash.slice(1)).get('idea');
+    if (sent) idea.value = sent.slice(0, 400);
     idea.addEventListener('input', update);
     update();
-    copy.hidden = false;
-    copy.addEventListener('click', async () => {
-      try {
-        await navigator.clipboard.writeText(message());
-        hint.textContent = 'Copied. In the Claude app on your Mac, open Code, paste it and press Return.';
-      } catch {
-        hint.textContent = 'Your browser blocked copying. Use Open in Claude instead.';
+
+    copy.hidden = send.hidden = false;
+    copy.addEventListener('click', () =>
+      toClipboard(message(), 'Copied. In the Claude app on your Mac, open Code, paste it and press Return.'));
+    send.addEventListener('click', async () => {
+      const url = new URL(location.pathname, location.origin);
+      if (idea.value.trim()) url.hash = new URLSearchParams({ idea: idea.value.trim() }).toString();
+      if (navigator.share) {
+        try { await navigator.share({ title: document.title, url: url.href }); } catch { /* closed the share sheet */ }
+      } else {
+        await toClipboard(url.href, 'Link copied. Open it on your Mac.');
       }
     });
   });

@@ -26,8 +26,8 @@ const [lead, ...others] = skills;
           <li class={`packet small ${data.colour}`}>
             <h2>{data.status === 'ready' ? <a href={`/${id}/`}>{data.name}</a> : data.name}</h2>
             <p>{data.summary}</p>
-            <Art kind={data.art} />
             {data.status === 'planned' && <strong class="planned">Not ready yet</strong>}
+            <Art kind={data.art} />
           </li>
         ))}
       </ul>
@@ -48,10 +48,23 @@ const [lead, ...others] = skills;
       <h2>Already use Claude Code?</h2>
       <div class="prose">
         <p>Run these inside a session, then ask for what you want.</p>
-        <pre tabindex="0"><code>/plugin marketplace add Rohin-Chopra/skills
+        <pre><code>/plugin marketplace add Rohin-Chopra/skills
 /plugin install iphone-app@rohin-skills</code></pre>
+        <button class="text-button" type="button" data-copy-commands hidden>Copy the commands</button>
         <p>Every skill is plain Markdown and shell scripts. <a href={GITHUB}>Read the source on GitHub</a>, or <a href={`${GITHUB}/issues/new`}>suggest the next skill</a>.</p>
       </div>
     </div>
   </section>
 </Base>
+<script>
+  const button = document.querySelector<HTMLButtonElement>('[data-copy-commands]')!;
+  button.hidden = false;
+  button.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(document.querySelector('.dev pre')!.textContent!);
+      button.textContent = 'Copied';
+    } catch {
+      button.textContent = 'Copying is blocked. Select the text instead.';
+    }
+  });
+</script>
