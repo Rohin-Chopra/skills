@@ -6,7 +6,16 @@ Skills for [Claude Code](https://code.claude.com). Each folder is one skill.
 | --- | --- |
 | [iphone-app](iphone-app/SKILL.md) | Build an iPhone app and run it on your own phone, starting from a Mac with nothing installed. No paid Apple account needed. |
 
-## Install
+**Browse them at [skills.rohinchopra.com](https://skills.rohinchopra.com).** On a Mac, the site has a button that opens Claude with everything filled in, so you don't need the steps below.
+
+## Install in Claude Code
+
+```
+/plugin marketplace add Rohin-Chopra/skills
+/plugin install iphone-app@rohin-skills
+```
+
+Or copy the folder yourself:
 
 ```sh
 git clone https://github.com/Rohin-Chopra/skills.git
@@ -43,3 +52,12 @@ cd iphone-app/scripts
 ## License
 
 [MIT](LICENSE)
+
+## The website
+
+`site/` is an Astro site and `infra/` hosts it on S3 and CloudFront with Pulumi. To list a new skill, add a Markdown file to `site/src/content/skills/`.
+
+```sh
+cd site && npm install && npm run dev   # work on it
+infra/deploy.sh                         # publish it
+```

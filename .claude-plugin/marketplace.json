@@ -1,0 +1,11 @@
+{
+  "name": "rohin-skills",
+  "owner": { "name": "Rohin Chopra" },
+  "plugins": [
+    {
+      "name": "iphone-app",
+      "source": "./iphone-app",
+      "description": "Build an iPhone app and run it on your own phone, starting from a Mac with nothing installed."
+    }
+  ]
+}

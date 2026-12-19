@@ -1,0 +1,47 @@
+---
+// The idea field and the Open in Claude button. Without JavaScript the link still works, minus the idea.
+import type { CollectionEntry } from 'astro:content';
+import { claudeLink, DOWNLOAD, promptFor } from '../claude';
+interface Props { skill: CollectionEntry<'skills'> }
+const { skill } = Astro.props;
+const d = skill.data;
+if (d.status !== 'ready') throw new Error(`${skill.id} is not ready`);
+const prompt = promptFor(skill.id, d.goal);
+---
+<div class="start" data-start data-prompt={prompt}>
+  <label for="idea">{d.ideaLabel}</label>
+  <textarea id="idea" rows="2" maxlength="400" placeholder={d.ideaExample} autocomplete="off"></textarea>
+  <div class="actions">
+    <a class="button" href={claudeLink(prompt)} data-open>Open in Claude</a>
+    <button class="text-button" type="button" data-copy hidden>Copy the message instead</button>
+  </div>
+  <p class="hint" role="status" data-hint>
+    <span class="on-mac">Opens the Claude app on your Mac with your message typed in. Nothing happens? <a href={DOWNLOAD}>Get the Claude app</a> first.</span>
+    <span class="on-phone">This needs a Mac. Open this page there to start.</span>
+  </p>
+</div>
+<script>
+  document.querySelectorAll<HTMLElement>('[data-start]').forEach((root) => {
+    const idea = root.querySelector<HTMLTextAreaElement>('textarea')!;
+    const open = root.querySelector<HTMLAnchorElement>('[data-open]')!;
+    const copy = root.querySelector<HTMLButtonElement>('[data-copy]')!;
+    const hint = root.querySelector<HTMLElement>('[data-hint]')!;
+    const packet = root.closest<HTMLElement>('.packet');
+    const message = () => root.dataset.prompt + (idea.value.trim() || '');
+    const update = () => {
+      open.href = `claude://code/new?q=${encodeURIComponent(message())}`;
+      packet?.style.setProperty('--grow', String(Math.min(idea.value.trim().length / 36, 1)));
+    };
+    idea.addEventListener('input', update);
+    update();
+    copy.hidden = false;
+    copy.addEventListener('click', async () => {
+      try {
+        await navigator.clipboard.writeText(message());
+        hint.textContent = 'Copied. In the Claude app on your Mac, open Code, paste it and press Return.';
+      } catch {
+        hint.textContent = 'Your browser blocked copying. Use Open in Claude instead.';
+      }
+    });
+  });
+</script>

@@ -1,0 +1,57 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Art from '../components/Art.astro';
+import Start from '../components/Start.astro';
+import { GITHUB } from '../claude';
+
+const skills = (await getCollection('skills')).sort((a, b) => a.data.order - b.data.order);
+const [lead, ...others] = skills;
+---
+<Base title="Rohin's skills: make real things with Claude" description="Free skills that let Claude guide you through making something real, like your own iPhone app. No coding needed.">
+  <h1 class="wrap headline">Plant one sentence.<br />Grow a real app.</h1>
+
+  <section class="rack" aria-label="Skills">
+    <div class="wrap hooks">
+      <article class={`packet lead ${lead.data.colour}`}>
+        <div class="copy">
+          <h2><a href={`/${lead.id}/`}>{lead.data.name}</a></h2>
+          <p>{lead.data.summary}</p>
+          <Start skill={lead} />
+        </div>
+        <Art kind={lead.data.art} />
+      </article>
+      <ul class="others">
+        {others.map(({ id, data }) => (
+          <li class={`packet small ${data.colour}`}>
+            <h2>{data.status === 'ready' ? <a href={`/${id}/`}>{data.name}</a> : data.name}</h2>
+            <p>{data.summary}</p>
+            <Art kind={data.art} />
+            {data.status === 'planned' && <strong class="planned">Not ready yet</strong>}
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <section class="how wrap" id="how">
+    <h2>A skill is a set of instructions Claude follows</h2>
+    <div class="prose">
+      <p>Claude can already write code. A skill teaches it the rest of the job: what to install, in what order, what goes wrong and how to fix it.</p>
+      <p>So you don't follow a tutorial. You say what you want, and Claude does the work on your Mac. It stops to ask when it needs something only you can do, like typing a password.</p>
+      <p><a class="big-link" href={`/${lead.id}/`}>See what's involved in making an iPhone app</a></p>
+    </div>
+  </section>
+
+  <section class="dev">
+    <div class="wrap">
+      <h2>Already use Claude Code?</h2>
+      <div class="prose">
+        <p>Run these inside a session, then ask for what you want.</p>
+        <pre tabindex="0"><code>/plugin marketplace add Rohin-Chopra/skills
+/plugin install iphone-app@rohin-skills</code></pre>
+        <p>Every skill is plain Markdown and shell scripts. <a href={GITHUB}>Read the source on GitHub</a>, or <a href={`${GITHUB}/issues/new`}>suggest the next skill</a>.</p>
+      </div>
+    </div>
+  </section>
+</Base>

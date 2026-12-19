@@ -1,0 +1,8 @@
+name: skills
+description: Skills catalogue at skills.rohinchopra.com (static site)
+runtime:
+  name: nodejs
+  options:
+    typescript: true
+backend:
+  url: s3://rohin-skills-pulumi-state-mel?region=ap-southeast-4

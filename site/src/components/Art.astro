@@ -1,0 +1,45 @@
+---
+// Every plant is the finished thing in bloom. Drawn at 240 x 420, rooted at the bottom edge.
+interface Props { kind: 'phone' | 'browser' | 'tv' | 'terminal' }
+const { kind } = Astro.props;
+---
+{kind === 'phone' ? (
+  <div class="phone-plant" aria-hidden="true">
+    <svg viewBox="0 0 400 420" preserveAspectRatio="xMidYMax meet">
+      <path class="stem" d="M200 420V0" />
+      <g class="leaf l1"><path d="M200 400C90 412 34 350 14 280c104-8 178 34 186 120z" /><path class="vein" d="M200 400C150 366 92 320 14 280" /></g>
+      <g class="leaf l2"><path d="M200 345c110 12 166-50 186-120-104-8-178 34-186 120z" /><path class="vein" d="M200 345c50-34 108-80 186-120" /></g>
+      <g class="leaf l3"><path d="M200 235C120 240 76 196 62 140c78-2 130 30 138 95z" /><path class="vein" d="M200 235c-36-30-80-64-138-95" /></g>
+      <g class="leaf l4"><path d="M200 170c80 5 124-39 138-95-78-2-130 30-138 95z" /><path class="vein" d="M200 170c36-30 80-64 138-95" /></g>
+    </svg>
+    <img src="/water-log.webp" width="780" height="1688" alt="" />
+  </div>
+) : (
+  <svg class="art" viewBox="0 0 240 300" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
+    {kind === 'browser' && <>
+      <path class="stem" d="M120 520V150" />
+      <path class="green" d="M120 280c-54 4-84-26-94-62 54-2 88 18 94 62zM120 262c54 4 84-26 94-62-54-2-88 18-94 62z" />
+      {Array.from({ length: 12 }, (_, i) => <ellipse cx="120" cy="34" rx="19" ry="32" fill="var(--marigold)" transform={`rotate(${i * 30} 120 106)`} />)}
+      <rect x="58" y="62" width="124" height="88" rx="9" fill="var(--ink)" />
+      <path d="M65 82h110v54a7 7 0 0 1-7 7H72a7 7 0 0 1-7-7z" fill="#fff" />
+      <circle cx="73" cy="72" r="3.5" fill="var(--red)" /><circle cx="85" cy="72" r="3.5" fill="var(--marigold)" /><circle cx="97" cy="72" r="3.5" fill="var(--ground)" />
+      <path d="M78 98h56M78 112h84M78 126h40" stroke="var(--violet)" stroke-width="7" stroke-linecap="round" />
+    </>}
+    {kind === 'tv' && <>
+      <path class="stem" d="M120 520V140" />
+      <path class="green" d="M120 290C60 290 34 250 30 196c58 6 90 36 90 94zM120 290c60 0 86-40 90-94-58 6-90 36-90 94z" />
+      <path class="green" d="M120 268c-34-18-44-52-34-88 30 18 42 50 34 88z" />
+      <rect x="18" y="34" width="204" height="122" rx="12" fill="var(--ink)" />
+      <rect x="27" y="43" width="186" height="104" rx="5" fill="var(--blue)" />
+      <path d="M27 120c40-40 66-10 96-30 34-22 50-10 90-36v88a5 5 0 0 1-5 5H32a5 5 0 0 1-5-5z" fill="var(--ground)" />
+      <circle cx="70" cy="72" r="14" fill="#fff" />
+    </>}
+    {kind === 'terminal' && <>
+      <rect x="78" y="96" width="84" height="440" rx="42" class="green" />
+      <path d="M92 236H58a20 20 0 0 1-20-20v-40M148 208h34a20 20 0 0 0 20-20v-30" fill="none" stroke="#2c8a45" stroke-width="32" stroke-linecap="round" />
+      <path d="M104 190v280M120 178v290M136 190v280" stroke="var(--ink)" stroke-width="3" stroke-dasharray="3 13" stroke-linecap="round" />
+      <rect x="40" y="30" width="160" height="112" rx="12" fill="var(--ink)" />
+      <path d="M64 64l24 20-24 20M100 106h42" fill="none" stroke="var(--ground)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+    </>}
+  </svg>
+)}

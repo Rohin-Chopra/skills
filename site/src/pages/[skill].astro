@@ -1,0 +1,57 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Art from '../components/Art.astro';
+import Start from '../components/Start.astro';
+import { GITHUB } from '../claude';
+
+export async function getStaticPaths() {
+  const ready = await getCollection('skills', ({ data }) => data.status === 'ready');
+  return ready.map((skill) => ({ params: { skill: skill.id }, props: { skill } }));
+}
+const { skill } = Astro.props;
+const d = skill.data;
+if (d.status !== 'ready') throw new Error('unreachable');
+---
+<Base title={`${d.name}: a skill for Claude`} description={d.summary}>
+  <div class="rack detail">
+    <div class="wrap">
+      <article class={`packet lead ${d.colour}`}>
+        <div class="copy">
+          <h1>{d.name}</h1>
+          <p>{d.summary}</p>
+          <Start skill={skill} />
+        </div>
+        <Art kind={d.art} />
+      </article>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <article class={`back ${d.colour}`}>
+      <section>
+        <h2>What you need</h2>
+        <dl class="needs">
+          {d.needs.map((n) => <div><dt>{n.item}</dt><dd>{n.note}</dd></div>)}
+        </dl>
+      </section>
+      <section>
+        <h2>What happens</h2>
+        <ol class="steps">
+          {d.steps.map((s) => (
+            <li>
+              <h3>{s.title}</h3>
+              <p>{s.text}</p>
+              <p class="you"><strong>Your part:</strong> {s.you}</p>
+            </li>
+          ))}
+        </ol>
+      </section>
+      <section>
+        <h2>Good to know</h2>
+        <ul class="limits">{d.limits.map((l) => <li>{l}</li>)}</ul>
+        <p class="source"><a href={`${GITHUB}/tree/main/${skill.id}`}>Read exactly what Claude will follow, on GitHub</a></p>
+      </section>
+    </article>
+  </div>
+</Base>
