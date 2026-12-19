@@ -1,0 +1,15 @@
+// App settings. Edit them here, not in Xcode's project editor.
+
+PRODUCT_BUNDLE_IDENTIFIER = __BUNDLE_ID__
+INFOPLIST_KEY_CFBundleDisplayName = __DISPLAY_NAME__
+MARKETING_VERSION = 1.0
+CURRENT_PROJECT_VERSION = 1
+IPHONEOS_DEPLOYMENT_TARGET = 17.0
+
+// iOS closes an app that uses these without a reason. Uncomment what you need.
+// INFOPLIST_KEY_NSCameraUsageDescription = Take photos to add to your entries.
+// INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = Show places near you.
+// INFOPLIST_KEY_NSMicrophoneUsageDescription = Record voice notes.
+
+// DEVELOPMENT_TEAM, written by run-phone.sh. Not in git.
+#include? "Local.xcconfig"

@@ -1,0 +1,7 @@
+# Generated from project.yml
+*.xcodeproj/
+build/
+xcuserdata/
+.DS_Store
+# Your Apple team ID. Each person signs with their own.
+Local.xcconfig

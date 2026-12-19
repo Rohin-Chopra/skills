@@ -1,0 +1,45 @@
+# Skills
+
+Skills for [Claude Code](https://code.claude.com). Each folder is one skill.
+
+| Skill | What it does |
+| --- | --- |
+| [iphone-app](iphone-app/SKILL.md) | Build an iPhone app and run it on your own phone, starting from a Mac with nothing installed. No paid Apple account needed. |
+
+## Install
+
+```sh
+git clone https://github.com/Rohin-Chopra/skills.git
+mkdir -p ~/.claude/skills
+cp -R skills/iphone-app ~/.claude/skills/
+```
+
+No `git` yet? Use **Code > Download ZIP** above and copy the `iphone-app` folder to `~/.claude/skills/`.
+
+## iphone-app
+
+Open Claude Code and say what you want:
+
+> Make me an iPhone app that tracks how much water I drink, and put it on my phone.
+
+Claude checks your Mac, walks you through installing Homebrew and Xcode, writes the app, shows it in the simulator and installs it on your iPhone.
+
+**You need** a Mac, an iPhone with a cable, a free Apple Account and roughly 50 GB of free disk space. Xcode is a big download, so the first setup is slow. After that, putting a change on your phone is one command.
+
+**Good to know:** with a free Apple Account, the app stops opening after 7 days. Ask Claude to install it again to renew it. Your data stays.
+
+### Without Claude
+
+The scripts work by themselves:
+
+```sh
+cd iphone-app/scripts
+./doctor.sh                           # what is missing, and how to fix it
+./new-app.sh "Water Log" ~/Projects   # create an app
+./run-sim.sh ~/Projects/WaterLog      # open it in the simulator
+./run-phone.sh ~/Projects/WaterLog    # put it on your iPhone
+```
+
+## License
+
+[MIT](LICENSE)
