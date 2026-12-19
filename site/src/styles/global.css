@@ -45,16 +45,16 @@ a:hover { text-decoration-thickness: .16em; }
 .lead :is(h1, h2) { font-size: clamp(2.9rem, 4.4vw, 4.1rem); line-height: .9; }
 .lead .copy > p { margin-top: 1rem; max-width: 30ch; }
 
-.phone-plant { --w: 12rem; --rise: 5rem; position: relative; align-self: end; height: 100%; min-height: 36rem; }
+.phone-plant { --w: 12rem; --foot: 11.2rem; --rise: .8rem; position: relative; align-self: end; height: 100%; min-height: 36rem; }
 .phone-plant svg { position: absolute; bottom: -1px; left: 50%; translate: -50%; width: 21rem; overflow: visible; }
-.phone-plant img { position: absolute; left: 50%; bottom: 4.6rem; width: var(--w); height: auto; border: .5rem solid var(--ink); border-radius: 2rem; transform: translate(-50%, calc(var(--grow) * var(--rise) * -1)) rotate(calc(5deg - var(--grow) * 5deg)) scale(calc(.9 + var(--grow) * .1)); transform-origin: 50% 100%; transition: transform .9s var(--out); }
+.phone-plant img { position: absolute; left: 50%; bottom: var(--foot); width: var(--w); height: auto; border: .5rem solid var(--ink); border-radius: 2rem; transform: translate(-50%, calc(var(--grow) * var(--rise) * -1)) rotate(calc(5deg - var(--grow) * 5deg)) scale(calc(.74 + var(--grow) * .26)); transform-origin: 50% 100%; transition: transform .9s var(--out); }
 .stem { stroke: var(--ink); stroke-width: 20; }
 .leaf path { fill: var(--leaf); } .leaf .vein { fill: none; stroke: var(--ink); stroke-width: 4; }
 .l3 path:not(.vein), .l4 path:not(.vein) { fill: #55b04c; }
 .green { fill: var(--leaf); }
 .leaf { transform-box: view-box; transition: transform .9s var(--out); }
-.l1 { transform-origin: 200px 400px; transform: scale(calc(.82 + var(--grow) * .18)); }
-.l2 { transform-origin: 200px 345px; transform: scale(calc(.72 + var(--grow) * .28)) rotate(calc(10deg - var(--grow) * 10deg)); }
+.l1 { transform-origin: 200px 400px; transform: scale(calc(.9 + var(--grow) * .1)); }
+.l2 { transform-origin: 200px 345px; transform: scale(calc(.84 + var(--grow) * .16)) rotate(calc(10deg - var(--grow) * 10deg)); }
 .l3 { transform-origin: 200px 318px; transform: scale(calc(var(--grow) * 1)); transition-delay: .08s; }
 .l4 { transform-origin: 200px 272px; transform: scale(calc(var(--grow) * 1)); transition-delay: .16s; }
 
@@ -95,7 +95,7 @@ pre { margin: 0; padding: 1.1rem 1.25rem; white-space: pre-wrap; overflow-wrap: 
 footer { padding-block: 2.5rem; font-size: 1.0625rem; }
 
 /* Skill page: the packet, then its back. */
-.detail .phone-plant { --w: 16rem; min-height: 45rem; }
+.detail .phone-plant { --w: 16rem; --foot: 9.6rem; min-height: 46rem; }
 .detail .phone-plant svg { width: 24rem; }
 .detail .lead { grid-template-columns: minmax(0, 1fr) minmax(0, 24rem); padding-inline: clamp(1.5rem, 5vw, 4.5rem); }
 .detail .lead h1 { font-size: clamp(3.2rem, 9vw, 6rem); }
@@ -127,7 +127,7 @@ dt { font-weight: 700; font-size: 1.375rem; line-height: 1.25; } dd { max-width:
   .back section > :not(h2) { grid-column: 1; }
   .lead, .detail .lead { grid-template-columns: minmax(0, 1fr); padding-inline: 1.4rem; }
   .lead .copy { padding-bottom: 0; }
-  .phone-plant, .detail .phone-plant { --w: 12rem; min-height: 0; height: 37rem; }
+  .phone-plant, .detail .phone-plant { --w: 12rem; --foot: 10.4rem; min-height: 0; height: 38.5rem; }
   .phone-plant svg { width: 16rem; }
   .others { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
   .small { display: grid; grid-template-columns: minmax(0, 1fr) 7rem; column-gap: 1rem; align-content: start; min-height: 0; padding: 2.6rem 1.1rem 1.5rem; }

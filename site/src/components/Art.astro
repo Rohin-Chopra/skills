@@ -7,10 +7,12 @@ const { kind } = Astro.props;
   <div class="phone-plant">
     <svg viewBox="0 0 400 420" preserveAspectRatio="xMidYMax meet" aria-hidden="true">
       <path class="stem" d="M200 420V0" />
-      <g class="leaf l1"><path d="M200 400C90 412 34 350 14 280c104-8 178 34 186 120z" /><path class="vein" d="M200 400C150 366 92 320 14 280" /></g>
-      <g class="leaf l2"><path d="M200 345c110 12 166-50 186-120-104-8-178 34-186 120z" /><path class="vein" d="M200 345c50-34 108-80 186-120" /></g>
-      <g class="leaf l3"><path d="M200 318C140 352 62 336 6 282c74-34 158-20 194 36z" /><path class="vein" d="M200 318C140 300 70 288 6 282" /></g>
-      <g class="leaf l4"><path d="M200 272c60 34 138 18 194-36-74-34-158-20-194 36z" /><path class="vein" d="M200 272c60-18 130-30 194-36" /></g>
+      <g transform="translate(0 -42)">
+        <g class="leaf l1"><path d="M200 400C90 412 34 350 14 280c104-8 178 34 186 120z" /><path class="vein" d="M200 400C150 366 92 320 14 280" /></g>
+        <g class="leaf l2"><path d="M200 345c110 12 166-50 186-120-104-8-178 34-186 120z" /><path class="vein" d="M200 345c50-34 108-80 186-120" /></g>
+        <g class="leaf l3"><path d="M200 318C140 352 62 336 6 282c74-34 158-20 194 36z" /><path class="vein" d="M200 318C140 300 70 288 6 282" /></g>
+        <g class="leaf l4"><path d="M200 272c60 34 138 18 194-36-74-34-158-20-194 36z" /><path class="vein" d="M200 272c60-18 130-30 194-36" /></g>
+      </g>
     </svg>
     <img src="/water-log.webp" width="780" height="1688" alt="Water Log, an iPhone app made with this skill. It shows 5 of 8 glasses drunk and a button to add another." />
   </div>
